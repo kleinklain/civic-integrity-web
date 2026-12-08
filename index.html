@@ -374,7 +374,8 @@ ol, ul { list-style: none; }
   .cell { padding: 0 16px; }
   .hero { margin-top: -74px; padding-top: 74px; }
   .hero-grid { padding: 48px 0 64px; gap: 40px; }
-  .hero-art { max-width: 220px; }
+  .hero-art { display: none; }
+  .actions .btn { flex: 1 1 auto; justify-content: space-between; }
   .sec { padding: 72px 0; }
   .closing { padding: 72px 0 32px; }
   .say { padding: 80px 0 72px; }
@@ -392,14 +393,21 @@ ol, ul { list-style: none; }
   .tf-body { padding: 18px; }
   .status { grid-template-columns: 1fr; }
   .status li + li { border-left: 0; border-top: 1px solid var(--line); }
-  .chain { grid-template-columns: 1fr; gap: 10px; margin: 40px 0 20px; }
-  .arrow { justify-self: start; padding-left: 22px; transform: rotate(90deg); }
+  .chain { grid-template-columns: 1fr; gap: 0; margin: 40px 0 20px; border: 1px solid var(--line); }
+  .arrow { display: none; }
+  .node { border: 0; padding: 18px 18px 18px 20px; gap: 6px; }
+  .chain > .node ~ .node { border-top: 1px solid var(--line); }
+  .node--weak { background: var(--panel); box-shadow: inset 3px 0 0 var(--accent); }
+  .node .h3 { font-size: 18px; }
   .sdg { padding: 24px; }
   .cta { padding: 22px 20px; margin: 32px 0 44px; }
   .cta .h2 { font-size: clamp(22px, 6.2vw, 30px); }
   .cta svg { width: 50px; }
   .refcols { columns: 1; }
   .legal { flex-direction: column; gap: 10px; }
+}
+@media (max-width: 400px) {
+  .term { font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
