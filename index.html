@@ -8,9 +8,9 @@
 <meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
 <title>Civic Integrity Movement</title>
-<meta name="description" content="Program edukasi antikorupsi untuk mahasiswa Telkom University: pre-test, video dan materi, lalu post-test.">
+<meta name="description" content="Program edukasi antikorupsi untuk mahasiswa Telkom University: video, materi, kode etik tiap fakultas, dan survei singkat.">
 <meta property="og:title" content="Civic Integrity Movement">
-<meta property="og:description" content="Program edukasi antikorupsi untuk mahasiswa Telkom University: pre-test, video dan materi, lalu post-test.">
+<meta property="og:description" content="Program edukasi antikorupsi untuk mahasiswa Telkom University: video, materi, kode etik tiap fakultas, dan survei singkat.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="/poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -301,7 +301,7 @@ ol, ul { list-style: none; }
 
 /* closing */
 .closing { padding: 112px 0 40px; }
-.post { display: flex; align-items: flex-end; margin: 22px 0 20px; }
+.post { display: block; margin: 22px 0 20px; }
 .blk { display: inline-block; width: .42em; height: .78em; margin: 0 0 .1em .1em; background: var(--accent); animation: blink 1.1s steps(1) infinite; }
 .closing > .wrap > .mono { max-width: 56ch; }
 .cta { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin: 40px 0 56px; padding: 34px 36px; background: var(--accent); color: var(--on-accent); transition: filter .2s; }
@@ -313,6 +313,26 @@ ol, ul { list-style: none; }
 .refcols li { break-inside: avoid; margin-bottom: 10px; }
 .legal { display: flex; justify-content: space-between; gap: 16px; margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); }
 .legal a:hover { color: var(--ink); }
+
+/* kode etik */
+.fak { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); margin-top: 48px; }
+.fak li + li { border-top: 1px solid var(--line); }
+.fak li:nth-child(2) { border-top: 0; }
+.fak li:nth-child(odd) { border-right: 1px solid var(--line); }
+.fk { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 18px; align-items: center; padding: 20px 24px; transition: background .2s; }
+.fk:hover { background: var(--hover); }
+.fk:hover .gt { transform: translateX(4px); }
+.fk .fa { font: 500 14px/1 var(--mono); letter-spacing: .04em; color: var(--accent-text); }
+.fk .fn { display: grid; gap: 4px; min-width: 0; }
+.fk .fn > span:first-child { font-weight: 500; font-size: 17px; line-height: 1.3; letter-spacing: -.01em; }
+.fk .fn .small { overflow-wrap: anywhere; }
+.fak-note { margin-top: 18px; max-width: 72ch; }
+@media (max-width: 680px) {
+  .fak { grid-template-columns: 1fr; }
+  .fak li:nth-child(odd) { border-right: 0; }
+  .fak li:nth-child(2) { border-top: 1px solid var(--line); }
+  .fk { grid-template-columns: 40px minmax(0, 1fr) auto; gap: 14px; padding: 16px 18px; }
+}
 
 /* reveal */
 .js .rv { opacity: 0; transform: translateY(14px); transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--i, 0) * 60ms); }
@@ -400,13 +420,13 @@ ol, ul { list-style: none; }
     <ul class="links">
       <li><a href="#alur">Alur</a></li>
       <li><a href="#materi">Materi</a></li>
-      <li><a href="#survei">Survei</a></li>
+      <li><a href="#survei">Temuan</a></li>
       <li><a href="#tindakan">Tindakan</a></li>
       <li><a href="#nilai">Nilai</a></li>
+      <li><a href="#kode-etik">Kode etik</a></li>
     </ul>
     <div class="cells">
-      <a class="cell" href="https://forms.gle/h8FpJvMW6pyZCbns8" target="_blank" rel="noopener">Pre-test</a>
-      <a class="cell" href="#post-test">Post-test <span class="gt" aria-hidden="true">&gt;</span></a>
+      <a class="cell" href="https://forms.gle/b6T71ySxK9nTDxE2A" target="_blank" rel="noopener">Isi survei <span class="gt" aria-hidden="true">&gt;</span></a>
       <button class="cell menu-btn" type="button" aria-expanded="false" aria-controls="sheet"><i aria-hidden="true"></i>Menu</button>
     </div>
   </nav>
@@ -421,16 +441,17 @@ ol, ul { list-style: none; }
     <ol>
       <li style="--i:0"><a href="#alur"><span class="num">01</span>Alur</a></li>
       <li style="--i:1"><a href="#materi"><span class="num">02</span>Materi</a></li>
-      <li style="--i:2"><a href="#survei"><span class="num">03</span>Survei</a></li>
+      <li style="--i:2"><a href="#survei"><span class="num">03</span>Temuan survei</a></li>
       <li style="--i:3"><a href="#hambatan"><span class="num">04</span>Hambatan</a></li>
       <li style="--i:4"><a href="#tindakan"><span class="num">05</span>Tindakan</a></li>
       <li style="--i:5"><a href="#nilai"><span class="num">06</span>Nilai</a></li>
-      <li style="--i:6"><a href="#post-test"><span class="num">07</span>Post-test</a></li>
+      <li style="--i:6"><a href="#kode-etik"><span class="num">07</span>Kode etik</a></li>
+      <li style="--i:7"><a href="#isi-survei"><span class="num">08</span>Isi survei</a></li>
     </ol>
   </nav>
   <div class="actions">
-    <a class="btn btn--ink" href="https://forms.gle/h8FpJvMW6pyZCbns8" target="_blank" rel="noopener">Kerjakan pre-test <span class="gt">&gt;</span></a>
-    <a class="btn" href="https://forms.gle/VUACPuoT9hs24kQr5" target="_blank" rel="noopener">Kerjakan post-test <span class="gt">&gt;</span></a>
+    <a class="btn btn--ink" href="https://forms.gle/b6T71ySxK9nTDxE2A" target="_blank" rel="noopener">Isi survei <span class="gt">&gt;</span></a>
+    <a class="btn" href="#kode-etik">Kode etik fakultas <span class="gt">&gt;</span></a>
   </div>
 </div>
 
@@ -441,10 +462,10 @@ ol, ul { list-style: none; }
       <div class="hero-text">
         <p class="term mono ent" style="--e:0ms" aria-label="civic-integrity, gerakan antikorupsi"><span class="muted" aria-hidden="true">&gt; </span><span data-type aria-hidden="true">civic-integrity</span><span class="muted" data-type aria-hidden="true"> / gerakan antikorupsi</span><span class="cur" aria-hidden="true"></span></p>
         <h1 class="h1 ent" id="judul" style="--e:120ms">Tahu ada yang curang,<br><span class="acc">lalu bertindak</span></h1>
-        <p class="mono sub ent" style="--e:240ms">Program edukasi antikorupsi untuk mahasiswa Telkom University. Kerjakan pre-test, tonton video, baca materinya, lalu tutup dengan post-test.</p>
+        <p class="mono sub ent" style="--e:240ms">Program edukasi antikorupsi untuk mahasiswa Telkom University. Tonton videonya, baca materinya, cek kode etik fakultasmu, lalu isi survei singkat di akhir.</p>
         <div class="actions ent" style="--e:340ms">
-          <a class="btn btn--ink" href="https://forms.gle/h8FpJvMW6pyZCbns8" target="_blank" rel="noopener">Kerjakan pre-test <span class="gt">&gt;</span></a>
-          <a class="btn" href="#alur">Tonton video <span class="gt">&gt;</span></a>
+          <a class="btn btn--ink" href="#alur">Mulai dari video <span class="gt">&gt;</span></a>
+          <a class="btn" href="https://forms.gle/b6T71ySxK9nTDxE2A" target="_blank" rel="noopener">Isi survei <span class="gt">&gt;</span></a>
         </div>
         <dl class="kpis ent" style="--e:440ms">
           <div><dt class="label">Pernah tahu</dt><dd class="pix" data-count="91.7" data-suffix="%">91,7%</dd><dd class="small">melihat teman curang</dd></div>
@@ -464,17 +485,17 @@ ol, ul { list-style: none; }
       <div class="col">
         <div class="shead rv">
           <p class="idx label"><span class="acc-t">[01]</span>Alur program<i class="rule"></i></p>
-          <h2 class="h2" id="h-alur">Tiga langkah, sekitar 20 menit</h2>
-          <p class="lead">Ikuti urutannya supaya hasil pre-test dan post-test bisa dibandingkan.</p>
+          <h2 class="h2" id="h-alur">Tiga langkah singkat</h2>
+          <p class="lead">Tonton videonya, pahami aturannya, lalu sampaikan pendapatmu lewat survei.</p>
         </div>
         <ol class="table rv">
-          <li class="row"><span class="num">01</span><div><p class="h3">Pre-test</p><p class="desc">Jawab 10 soal sebelum membaca materi, supaya pemahaman awalmu tercatat.</p></div><span class="label chip">± 10 menit</span></li>
-          <li class="row"><span class="num">02</span><div><p class="h3">Video dan materi</p><p class="desc">Tonton videonya, lalu baca materi di halaman ini sampai bagian nilai Pancasila.</p></div><span class="label chip">Video 1:14</span></li>
-          <li class="row"><span class="num">03</span><div><p class="h3">Post-test</p><p class="desc">Kerjakan dengan NIM yang sama agar hasilnya bisa dibandingkan.</p></div><span class="label chip">± 10 menit</span></li>
+          <li class="row"><span class="num">01</span><div><p class="h3">Video dan materi</p><p class="desc">Tonton videonya, lalu baca materi di halaman ini sampai bagian nilai Pancasila.</p></div><span class="label chip">Video 1:14</span></li>
+          <li class="row"><span class="num">02</span><div><p class="h3">Kode etik fakultas</p><p class="desc">Buka kode etik mahasiswa sesuai fakultasmu supaya tahu aturan yang berlaku.</p></div><span class="label chip">8 fakultas</span></li>
+          <li class="row"><span class="num">03</span><div><p class="h3">Survei</p><p class="desc">Isi survei singkat tentang kepedulian terhadap kecurangan dan website ini. Jawabanmu anonim.</p></div><span class="label chip">3–5 menit</span></li>
         </ol>
         <div class="actions rv">
-          <a class="btn btn--ink" href="https://forms.gle/h8FpJvMW6pyZCbns8" target="_blank" rel="noopener">Kerjakan pre-test <span class="gt">&gt;</span></a>
-          <a class="btn" href="https://forms.gle/VUACPuoT9hs24kQr5" target="_blank" rel="noopener">Kerjakan post-test <span class="gt">&gt;</span></a>
+          <a class="btn btn--ink" href="https://forms.gle/b6T71ySxK9nTDxE2A" target="_blank" rel="noopener">Isi survei <span class="gt">&gt;</span></a>
+          <a class="btn" href="#kode-etik">Lihat kode etik <span class="gt">&gt;</span></a>
         </div>
       </div>
       <figure class="hud rv">
@@ -690,15 +711,38 @@ ol, ul { list-style: none; }
       </div>
     </div>
   </section>
+  <!-- ===== 07 KODE ETIK ===== -->
+  <section class="sec" id="kode-etik" aria-labelledby="h-kode">
+    <div class="wrap">
+      <div class="shead rv">
+        <p class="idx label"><span class="acc-t">[07]</span>Kode etik<i class="rule"></i></p>
+        <h2 class="h2" id="h-kode">Kode etik mahasiswa per fakultas</h2>
+        <p class="lead">Pilih fakultasmu untuk membuka halaman kode etiknya. Aturan dasarnya sama untuk semua fakultas, yaitu Kode Etik Mahasiswa Telkom University.</p>
+      </div>
+      <nav class="rv" aria-label="Kode etik per fakultas">
+        <ul class="fak">
+          <li><a class="fk" href="https://see.telkomuniversity.ac.id/layanan-kemahasiswaan/" target="_blank" rel="noopener"><span class="fa">FTE</span><span class="fn"><span>Fakultas Teknik Elektro</span><span class="small">see.telkomuniversity.ac.id</span></span><span class="gt" aria-hidden="true">&gt;</span></a></li>
+          <li><a class="fk" href="https://telkomuniversity.ac.id/aturan-dan-sanksi/" target="_blank" rel="noopener"><span class="fa">FRI</span><span class="fn"><span>Fakultas Rekayasa Industri</span><span class="small">telkomuniversity.ac.id</span></span><span class="gt" aria-hidden="true">&gt;</span></a></li>
+          <li><a class="fk" href="https://soc.telkomuniversity.ac.id/jenis-pelanggaran-kode-etik-mahasisw/" target="_blank" rel="noopener"><span class="fa">FIF</span><span class="fn"><span>Fakultas Informatika</span><span class="small">soc.telkomuniversity.ac.id</span></span><span class="gt" aria-hidden="true">&gt;</span></a></li>
+          <li><a class="fk" href="https://telkomuniversity.ac.id/aturan-dan-sanksi/" target="_blank" rel="noopener"><span class="fa">FEB</span><span class="fn"><span>Fakultas Ekonomi dan Bisnis</span><span class="small">telkomuniversity.ac.id</span></span><span class="gt" aria-hidden="true">&gt;</span></a></li>
+          <li><a class="fk" href="https://telkomuniversity.ac.id/aturan-dan-sanksi/" target="_blank" rel="noopener"><span class="fa">FKS</span><span class="fn"><span>Fakultas Komunikasi dan Ilmu Sosial</span><span class="small">telkomuniversity.ac.id</span></span><span class="gt" aria-hidden="true">&gt;</span></a></li>
+          <li><a class="fk" href="https://telkomuniversity.ac.id/aturan-dan-sanksi/" target="_blank" rel="noopener"><span class="fa">FIK</span><span class="fn"><span>Fakultas Industri Kreatif</span><span class="small">telkomuniversity.ac.id</span></span><span class="gt" aria-hidden="true">&gt;</span></a></li>
+          <li><a class="fk" href="https://telkomuniversity.ac.id/aturan-dan-sanksi/" target="_blank" rel="noopener"><span class="fa">FIT</span><span class="fn"><span>Fakultas Ilmu Terapan</span><span class="small">telkomuniversity.ac.id</span></span><span class="gt" aria-hidden="true">&gt;</span></a></li>
+          <li><a class="fk" href="https://telkomuniversity.ac.id/aturan-dan-sanksi/" target="_blank" rel="noopener"><span class="fa">FK</span><span class="fn"><span>Fakultas Kedokteran</span><span class="small">telkomuniversity.ac.id</span></span><span class="gt" aria-hidden="true">&gt;</span></a></li>
+        </ul>
+      </nav>
+      <p class="small fak-note rv">FTE dan FIF punya halaman sendiri di situs fakultasnya. Fakultas lain diarahkan ke halaman Kode Etik Mahasiswa Telkom University, karena kode etik itu berlaku untuk semua fakultas.</p>
+    </div>
+  </section>
 </main>
 
-<!-- ===== 07 POST-TEST ===== -->
-<footer class="sec closing" id="post-test" aria-labelledby="h-post">
+<!-- ===== 08 SURVEI ===== -->
+<footer class="sec closing" id="isi-survei" aria-labelledby="h-post">
   <div class="wrap">
-    <p class="idx label rv"><span class="acc-t">[07]</span>Langkah terakhir<i class="rule"></i></p>
-    <h2 class="h1 post" id="h-post">Post-test<span class="blk" aria-hidden="true"></span></h2>
-    <p class="mono muted">Kerjakan setelah menonton video dan membaca materi. Gunakan NIM yang sama seperti saat pre-test supaya hasilnya bisa dibandingkan.</p>
-    <a class="cta rv" href="https://forms.gle/VUACPuoT9hs24kQr5" target="_blank" rel="noopener"><span class="h2">Kerjakan post-test</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94 70" width="94" height="70" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="56" y="0" width="6" height="6" fill="currentColor"/><rect x="56" y="8" width="6" height="6" fill="currentColor"/><rect x="64" y="8" width="6" height="6" fill="currentColor"/><rect x="56" y="16" width="6" height="6" fill="currentColor"/><rect x="64" y="16" width="6" height="6" fill="currentColor"/><rect x="72" y="16" width="6" height="6" fill="currentColor"/><rect x="0" y="24" width="6" height="6" fill="currentColor"/><rect x="8" y="24" width="6" height="6" fill="currentColor"/><rect x="16" y="24" width="6" height="6" fill="currentColor"/><rect x="24" y="24" width="6" height="6" fill="currentColor"/><rect x="32" y="24" width="6" height="6" fill="currentColor"/><rect x="40" y="24" width="6" height="6" fill="currentColor"/><rect x="48" y="24" width="6" height="6" fill="currentColor"/><rect x="56" y="24" width="6" height="6" fill="currentColor"/><rect x="64" y="24" width="6" height="6" fill="currentColor"/><rect x="72" y="24" width="6" height="6" fill="currentColor"/><rect x="80" y="24" width="6" height="6" fill="currentColor"/><rect x="0" y="32" width="6" height="6" fill="currentColor"/><rect x="8" y="32" width="6" height="6" fill="currentColor"/><rect x="16" y="32" width="6" height="6" fill="currentColor"/><rect x="24" y="32" width="6" height="6" fill="currentColor"/><rect x="32" y="32" width="6" height="6" fill="currentColor"/><rect x="40" y="32" width="6" height="6" fill="currentColor"/><rect x="48" y="32" width="6" height="6" fill="currentColor"/><rect x="56" y="32" width="6" height="6" fill="currentColor"/><rect x="64" y="32" width="6" height="6" fill="currentColor"/><rect x="72" y="32" width="6" height="6" fill="currentColor"/><rect x="80" y="32" width="6" height="6" fill="currentColor"/><rect x="88" y="32" width="6" height="6" fill="currentColor"/><rect x="0" y="40" width="6" height="6" fill="currentColor"/><rect x="8" y="40" width="6" height="6" fill="currentColor"/><rect x="16" y="40" width="6" height="6" fill="currentColor"/><rect x="24" y="40" width="6" height="6" fill="currentColor"/><rect x="32" y="40" width="6" height="6" fill="currentColor"/><rect x="40" y="40" width="6" height="6" fill="currentColor"/><rect x="48" y="40" width="6" height="6" fill="currentColor"/><rect x="56" y="40" width="6" height="6" fill="currentColor"/><rect x="64" y="40" width="6" height="6" fill="currentColor"/><rect x="72" y="40" width="6" height="6" fill="currentColor"/><rect x="80" y="40" width="6" height="6" fill="currentColor"/><rect x="56" y="48" width="6" height="6" fill="currentColor"/><rect x="64" y="48" width="6" height="6" fill="currentColor"/><rect x="72" y="48" width="6" height="6" fill="currentColor"/><rect x="56" y="56" width="6" height="6" fill="currentColor"/><rect x="64" y="56" width="6" height="6" fill="currentColor"/><rect x="56" y="64" width="6" height="6" fill="currentColor"/></svg></a>
+    <p class="idx label rv"><span class="acc-t">[08]</span>Langkah terakhir<i class="rule"></i></p>
+    <h2 class="h1 post" id="h-post">Peduli atau diam?<span class="blk" aria-hidden="true"></span></h2>
+    <p class="mono muted">Bantu kami lewat survei singkat tentang kepedulian mahasiswa terhadap kecurangan dan website pelaporan kampus. Sekitar 3–5 menit, jawabanmu anonim.</p>
+    <a class="cta rv" href="https://forms.gle/b6T71ySxK9nTDxE2A" target="_blank" rel="noopener"><span class="h2">Isi survei</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94 70" width="94" height="70" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect x="56" y="0" width="6" height="6" fill="currentColor"/><rect x="56" y="8" width="6" height="6" fill="currentColor"/><rect x="64" y="8" width="6" height="6" fill="currentColor"/><rect x="56" y="16" width="6" height="6" fill="currentColor"/><rect x="64" y="16" width="6" height="6" fill="currentColor"/><rect x="72" y="16" width="6" height="6" fill="currentColor"/><rect x="0" y="24" width="6" height="6" fill="currentColor"/><rect x="8" y="24" width="6" height="6" fill="currentColor"/><rect x="16" y="24" width="6" height="6" fill="currentColor"/><rect x="24" y="24" width="6" height="6" fill="currentColor"/><rect x="32" y="24" width="6" height="6" fill="currentColor"/><rect x="40" y="24" width="6" height="6" fill="currentColor"/><rect x="48" y="24" width="6" height="6" fill="currentColor"/><rect x="56" y="24" width="6" height="6" fill="currentColor"/><rect x="64" y="24" width="6" height="6" fill="currentColor"/><rect x="72" y="24" width="6" height="6" fill="currentColor"/><rect x="80" y="24" width="6" height="6" fill="currentColor"/><rect x="0" y="32" width="6" height="6" fill="currentColor"/><rect x="8" y="32" width="6" height="6" fill="currentColor"/><rect x="16" y="32" width="6" height="6" fill="currentColor"/><rect x="24" y="32" width="6" height="6" fill="currentColor"/><rect x="32" y="32" width="6" height="6" fill="currentColor"/><rect x="40" y="32" width="6" height="6" fill="currentColor"/><rect x="48" y="32" width="6" height="6" fill="currentColor"/><rect x="56" y="32" width="6" height="6" fill="currentColor"/><rect x="64" y="32" width="6" height="6" fill="currentColor"/><rect x="72" y="32" width="6" height="6" fill="currentColor"/><rect x="80" y="32" width="6" height="6" fill="currentColor"/><rect x="88" y="32" width="6" height="6" fill="currentColor"/><rect x="0" y="40" width="6" height="6" fill="currentColor"/><rect x="8" y="40" width="6" height="6" fill="currentColor"/><rect x="16" y="40" width="6" height="6" fill="currentColor"/><rect x="24" y="40" width="6" height="6" fill="currentColor"/><rect x="32" y="40" width="6" height="6" fill="currentColor"/><rect x="40" y="40" width="6" height="6" fill="currentColor"/><rect x="48" y="40" width="6" height="6" fill="currentColor"/><rect x="56" y="40" width="6" height="6" fill="currentColor"/><rect x="64" y="40" width="6" height="6" fill="currentColor"/><rect x="72" y="40" width="6" height="6" fill="currentColor"/><rect x="80" y="40" width="6" height="6" fill="currentColor"/><rect x="56" y="48" width="6" height="6" fill="currentColor"/><rect x="64" y="48" width="6" height="6" fill="currentColor"/><rect x="72" y="48" width="6" height="6" fill="currentColor"/><rect x="56" y="56" width="6" height="6" fill="currentColor"/><rect x="64" y="56" width="6" height="6" fill="currentColor"/><rect x="56" y="64" width="6" height="6" fill="currentColor"/></svg></a>
     <div class="refs">
       <p class="label">Referensi</p>
       <ol class="refcols small">
@@ -877,7 +921,7 @@ ol, ul { list-style: none; }
   // Tautan nav menandai bagian yang sedang dibaca
   var links = document.querySelectorAll(".links a");
   if (hasIO) {
-    var owner = { hambatan: "survei", "post-test": "nilai" };
+    var owner = { hambatan: "survei", "isi-survei": "kode-etik" };
     var lo = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (!en.isIntersecting) return;
@@ -885,7 +929,7 @@ ol, ul { list-style: none; }
         links.forEach(function (a) { a.classList.toggle("is-current", a.getAttribute("href") === "#" + id); });
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
-    ["mulai", "alur", "materi", "survei", "hambatan", "tindakan", "nilai", "post-test"].forEach(function (id) { var el = document.getElementById(id); if (el) lo.observe(el); });
+    ["mulai", "alur", "materi", "survei", "hambatan", "tindakan", "nilai", "kode-etik", "isi-survei"].forEach(function (id) { var el = document.getElementById(id); if (el) lo.observe(el); });
   }
 })();
 </script>
