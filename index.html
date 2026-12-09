@@ -214,8 +214,8 @@ ol, ul { list-style: none; }
 .seg i.on { background: var(--c); }
 .seg--s { height: 10px; gap: 2px; }
 .seg--ind { --c: var(--c-ind); } .seg--rel { --c: var(--c-rel); } .seg--ins { --c: var(--c-ins); } .seg--oth { --c: var(--c-oth); }
-.js .seg i.on { background: var(--empty); transition: background 0s linear calc(var(--k) * 26ms); }
-.js .seg.in i.on { background: var(--c); }
+.js .seg i.on { background: var(--empty); }
+.js .seg i.on.lit { background: var(--c); }
 
 /* hambatan */
 .hamb { margin-top: 56px; }
@@ -379,7 +379,6 @@ ol, ul { list-style: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .rv, .js .hero .ent, .js .px rect, .js .saytext .w { opacity: 1 !important; transform: none !important; }
-  .js .seg i.on { background: var(--c); }
   .js .rv .rule, .js .hud.rv .hb { transform: none !important; opacity: 1 !important; }
 }
 </style>
@@ -567,13 +566,13 @@ ol, ul { list-style: none; }
         <div class="reasons rv">
           <p class="small">Alasan responden tidak bertindak saat mengetahui kecurangan. Responden boleh memilih lebih dari satu.</p>
           <ul style="display:grid;gap:20px">
-            <li class="reason"><div class="rh"><span>Merasa bukan urusan sendiri</span><span class="mono">61,1%</span></div><span class="seg seg--ind seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i class="on" style="--k:6"></i><i class="on" style="--k:7"></i><i class="on" style="--k:8"></i><i class="on" style="--k:9"></i><i class="on" style="--k:10"></i><i class="on" style="--k:11"></i><i class="on" style="--k:12"></i><i class="on" style="--k:13"></i><i class="on" style="--k:14"></i><i class="on" style="--k:15"></i><i class="on" style="--k:16"></i><i class="on" style="--k:17"></i><i class="on" style="--k:18"></i><i class="on" style="--k:19"></i><i class="on" style="--k:20"></i><i class="on" style="--k:21"></i><i class="on" style="--k:22"></i><i class="on" style="--k:23"></i><i class="on" style="--k:24"></i><i class="on" style="--k:25"></i><i class="on" style="--k:26"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-            <li class="reason"><div class="rh"><span>Tidak enak hati</span><span class="mono">27,8%</span></div><span class="seg seg--rel seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i class="on" style="--k:6"></i><i class="on" style="--k:7"></i><i class="on" style="--k:8"></i><i class="on" style="--k:9"></i><i class="on" style="--k:10"></i><i class="on" style="--k:11"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-            <li class="reason"><div class="rh"><span>Tidak tahu harus melapor ke mana</span><span class="mono">16,7%</span></div><span class="seg seg--ins seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i class="on" style="--k:6"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-            <li class="reason"><div class="rh"><span>Tidak percaya laporan ditindaklanjuti</span><span class="mono">16,7%</span></div><span class="seg seg--ins seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i class="on" style="--k:6"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-            <li class="reason"><div class="rh"><span>Takut dicap pengadu</span><span class="mono">13,9%</span></div><span class="seg seg--rel seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-            <li class="reason"><div class="rh"><span>Menjaga solidaritas</span><span class="mono">13,9%</span></div><span class="seg seg--rel seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-            <li class="reason"><div class="rh"><span>Menganggap sudah biasa</span><span class="mono">11,1%</span></div><span class="seg seg--oth seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="reason"><div class="rh"><span>Merasa bukan urusan sendiri</span><span class="mono" data-count="61.1" data-suffix="%">61,1%</span></div><span class="seg seg--ind seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i class="on" style="--k:6"></i><i class="on" style="--k:7"></i><i class="on" style="--k:8"></i><i class="on" style="--k:9"></i><i class="on" style="--k:10"></i><i class="on" style="--k:11"></i><i class="on" style="--k:12"></i><i class="on" style="--k:13"></i><i class="on" style="--k:14"></i><i class="on" style="--k:15"></i><i class="on" style="--k:16"></i><i class="on" style="--k:17"></i><i class="on" style="--k:18"></i><i class="on" style="--k:19"></i><i class="on" style="--k:20"></i><i class="on" style="--k:21"></i><i class="on" style="--k:22"></i><i class="on" style="--k:23"></i><i class="on" style="--k:24"></i><i class="on" style="--k:25"></i><i class="on" style="--k:26"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="reason"><div class="rh"><span>Tidak enak hati</span><span class="mono" data-count="27.8" data-suffix="%">27,8%</span></div><span class="seg seg--rel seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i class="on" style="--k:6"></i><i class="on" style="--k:7"></i><i class="on" style="--k:8"></i><i class="on" style="--k:9"></i><i class="on" style="--k:10"></i><i class="on" style="--k:11"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="reason"><div class="rh"><span>Tidak tahu harus melapor ke mana</span><span class="mono" data-count="16.7" data-suffix="%">16,7%</span></div><span class="seg seg--ins seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i class="on" style="--k:6"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="reason"><div class="rh"><span>Tidak percaya laporan ditindaklanjuti</span><span class="mono" data-count="16.7" data-suffix="%">16,7%</span></div><span class="seg seg--ins seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i class="on" style="--k:6"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="reason"><div class="rh"><span>Takut dicap pengadu</span><span class="mono" data-count="13.9" data-suffix="%">13,9%</span></div><span class="seg seg--rel seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="reason"><div class="rh"><span>Menjaga solidaritas</span><span class="mono" data-count="13.9" data-suffix="%">13,9%</span></div><span class="seg seg--rel seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="reason"><div class="rh"><span>Menganggap sudah biasa</span><span class="mono" data-count="11.1" data-suffix="%">11,1%</span></div><span class="seg seg--oth seg--s" style="--n:44" aria-hidden="true"><i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i><i class="on" style="--k:4"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
           </ul>
           <p class="legend small"><span><i class="sw" style="--c:var(--c-ind)"></i>Individual</span><span><i class="sw" style="--c:var(--c-rel)"></i>Relasional</span><span><i class="sw" style="--c:var(--c-ins)"></i>Institusional</span><span><i class="sw" style="--c:var(--c-oth)"></i>Lainnya</span></p>
         </div>
@@ -757,25 +756,29 @@ ol, ul { list-style: none; }
     rvEls.forEach(function (el) { ro.observe(el); });
   } else { rvEls.forEach(function (el) { el.classList.add("in"); }); }
 
-  // Bar segmen terisi kotak demi kotak
+  // Bar segmen terisi kotak demi kotak (perubahan warna, tetap jalan walau Reduce Motion aktif)
   var segs = document.querySelectorAll(".seg");
-  if (hasIO && !reduce) {
+  var fill = function (seg) { seg.querySelectorAll("i.on").forEach(function (c, i) { setTimeout(function () { c.classList.add("lit"); }, 120 + i * 30); }); };
+  if (hasIO) {
     var so = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); so.unobserve(en.target); } });
+      entries.forEach(function (en) { if (en.isIntersecting) { fill(en.target); so.unobserve(en.target); } });
     }, { threshold: .6 });
     segs.forEach(function (s) { so.observe(s); });
-  } else { segs.forEach(function (s) { s.classList.add("in"); }); }
+  } else { segs.forEach(function (s) { s.querySelectorAll("i.on").forEach(function (c) { c.classList.add("lit"); }); }); }
 
   // Angka menghitung naik
   var fmt = function (v, d, suf) { return v.toFixed(d).replace(".", ",") + suf; };
-  if (hasIO && !reduce) {
+  if (hasIO) {
     document.querySelectorAll("[data-count]").forEach(function (el) {
       var target = parseFloat(el.dataset.count), dec = (el.dataset.count.split(".")[1] || "").length, suf = el.dataset.suffix || "";
       el.textContent = fmt(0, dec, suf);
       var co = new IntersectionObserver(function (entries) {
         if (!entries[0].isIntersecting) return; co.disconnect();
+        var wait = (!reduce && el.closest(".hero")) ? 900 : 0;
+        setTimeout(function () {
         var t0 = performance.now(), dur = 1300;
         (function step(t) { var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(target * e, dec, suf); if (k < 1) requestAnimationFrame(step); })(t0);
+        }, wait);
       }, { threshold: .5 });
       co.observe(el);
     });
