@@ -244,45 +244,8 @@ ol, ul { list-style: none; }
 .tips li { display: grid; grid-template-columns: auto 1fr; gap: 14px; }
 .tips { display: grid; gap: 12px; }
 
-.tf { width: 480px; border: 1px solid var(--line2); background: var(--panel); }
-.tf-bar { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
-.wd { width: 8px; height: 8px; border: 1px solid var(--line2); }
-.tf-bar .small { margin-left: 4px; color: var(--ink); }
-.tf-live { margin-left: auto; display: flex; align-items: center; gap: 8px; }
-.tf-body { display: grid; gap: 18px; padding: 24px; }
-.toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); }
-.sw2 { display: flex; border: 1px solid var(--line2); font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
-.sw2 span { padding: 6px 10px; color: var(--muted); }
-.sw2 .on { background: var(--accent); color: var(--on-accent); }
-.lapor-fields { display: grid; gap: 16px; }
-.frow { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.field { display: grid; gap: 8px; min-width: 0; }
-.field input, .field select, .field textarea { display: block; width: 100%; min-width: 0; height: 46px; padding: 0 14px; border: 1px solid var(--line); border-radius: 0; background: var(--bg); font: 400 14px/1.4 var(--mono); -webkit-appearance: none; appearance: none; transition: border-color .2s, box-shadow .2s; }
-.field textarea { height: auto; min-height: 112px; padding: 12px 14px; resize: vertical; }
-.field input::placeholder, .field textarea::placeholder { color: var(--muted); opacity: 1; }
-.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
-.field [aria-invalid="true"] { border-color: var(--accent-text); }
-.field input[type="date"], .field input[type="time"] { line-height: 44px; text-align: left; }
-.field input::-webkit-date-and-time-value { text-align: left; margin: 0; }
-.field input::-webkit-calendar-picker-indicator { opacity: .55; cursor: pointer; }
-.sel { position: relative; }
-.sel select { padding-right: 40px; cursor: pointer; }
-.sel::after { content: ""; position: absolute; right: 16px; top: 50%; width: 7px; height: 7px; border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted); transform: translateY(-70%) rotate(45deg); pointer-events: none; }
-.err { font: 400 13px/1.4 var(--mono); color: var(--accent-text); }
-.send { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 17px 18px; border: 0; background: var(--accent); color: var(--on-accent); font: 500 14px/1 var(--mono); letter-spacing: .05em; text-transform: uppercase; cursor: pointer; transition: filter .2s, transform .12s; }
-.send:hover { filter: brightness(1.07); }
-.send:active { transform: translateY(1px); }
-.send:disabled { opacity: .7; cursor: progress; }
-.send > span:last-child { transition: transform .2s var(--ease); }
-.send:hover > span:last-child { transform: translateX(4px); }
-.done { display: grid; gap: 14px; justify-items: start; }
-.done:focus { outline: none; }
-.code { font-size: clamp(34px, 4.6vw, 48px); line-height: 1; }
-.status { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
-.status li { display: flex; align-items: center; gap: 8px; padding: 12px; font: 500 11px/1.3 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
-.status li + li { border-left: 1px solid var(--line); }
-.status li.on { color: var(--accent-text); }
-.status li.on::before { content: ""; width: 6px; height: 6px; background: var(--accent); flex: none; }
+
+.grid-2.tind { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
 
 /* nilai */
 .chain { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 16px; align-items: stretch; margin: 56px 0 24px; }
@@ -353,7 +316,8 @@ ol, ul { list-style: none; }
   .hero-art { justify-self: start; max-width: 340px; }
   .kpis { grid-template-columns: repeat(4, auto); }
   .grid-2 { grid-template-columns: 1fr; gap: 48px; }
-  .list, .bars, .reasons, .tf, .sdg { width: 100%; }
+  .list, .bars, .reasons, .sdg { width: 100%; }
+  .grid-2.tind { grid-template-columns: 1fr; gap: 32px; }
   .hud { width: min(360px, 100%); }
 }
 @media (min-width: 700px) and (max-width: 960px) {
@@ -390,9 +354,6 @@ ol, ul { list-style: none; }
   .brow { padding: 20px; }
   .ac summary { padding: 18px; gap: 14px; }
   .acb { padding: 0 18px 22px; }
-  .tf-body { padding: 18px; }
-  .status { grid-template-columns: 1fr; }
-  .status li + li { border-left: 0; border-top: 1px solid var(--line); }
   .chain { grid-template-columns: 1fr; gap: 0; margin: 40px 0 20px; border: 1px solid var(--line); }
   .arrow { display: none; }
   .node { border: 0; padding: 18px 18px 18px 20px; gap: 6px; }
@@ -617,11 +578,11 @@ ol, ul { list-style: none; }
 
   <!-- ===== 05 TINDAKAN ===== -->
   <section class="sec" id="tindakan" aria-labelledby="h-tindakan">
-    <div class="wrap grid-2">
-      <div class="col">
+    <div class="wrap grid-2 tind">
         <div class="shead rv">
           <p class="idx label"><span class="acc-t">[05]</span>Tindakan<i class="rule"></i></p>
           <h2 class="h2" id="h-tindakan">Mulai dari yang paling dekat</h2>
+          <p class="lead">Tiga hal yang bisa langsung kamu lakukan, dari teman terdekat sampai organisasi.</p>
         </div>
         <div class="table rv">
           <details class="ac" open>
@@ -645,42 +606,6 @@ ol, ul { list-style: none; }
             <div class="acb"><p class="muted">Pengurus menerbitkan laporan kas organisasi setiap bulan, dan anggota terbiasa bertanya ke mana uang kas digunakan.</p></div>
           </details>
         </div>
-      </div>
-
-      <form class="tf rv" id="lapor" novalidate aria-label="Formulir Lapor Aman">
-        <div class="tf-bar" aria-hidden="true"><i class="wd"></i><i class="wd"></i><i class="wd"></i><span class="small">lapor-aman.form</span><span class="tf-live label"><i class="dot"></i>Anonim</span></div>
-        <div class="tf-body">
-          <p class="mono muted">&gt; laporan masuk ke tim CIM tanpa nama dan email<span class="cur" aria-hidden="true"></span></p>
-          <div class="toggle" role="img" aria-label="Laporan tanpa nama dan email: aktif"><span class="label ink">Tanpa nama dan email</span><span class="sw2" aria-hidden="true"><span>Off</span><span class="on">On</span></span></div>
-          <div class="lapor-fields">
-            <div class="frow">
-              <div class="field"><label class="label" for="la-when">Tanggal kejadian</label><input id="la-when" name="when" type="date" required aria-describedby="la-when-err"></div>
-              <div class="field"><label class="label" for="la-time">Jam, bila ingat</label><input id="la-time" name="time" type="time"></div>
-            </div>
-            <span class="err" id="la-when-err" hidden>Isi tanggal kejadian, paling lambat hari ini.</span>
-            <div class="field"><label class="label" for="la-where">Di mana</label><div class="sel"><select id="la-where" name="where" required aria-describedby="la-where-err">
-              <option value="" selected disabled>Kelas, ujian, atau kegiatan</option>
-              <option>Ujian atau kuis</option>
-              <option>Tugas atau laporan praktikum</option>
-              <option>Kegiatan organisasi</option>
-              <option>Pengelolaan dana organisasi</option>
-              <option>Lainnya</option>
-            </select></div><span class="err" id="la-where-err" hidden>Pilih tempat kejadian.</span></div>
-            <div class="field"><label class="label" for="la-what">Apa yang terjadi</label><textarea id="la-what" name="what" required rows="4" placeholder="Ceritakan kejadiannya" aria-describedby="la-what-err"></textarea><span class="err" id="la-what-err" hidden>Ceritakan kejadiannya minimal satu kalimat.</span></div>
-            <div class="field"><label class="label" for="la-proof">Tautan bukti, bila ada</label><input id="la-proof" name="proof" type="url" inputmode="url" placeholder="https://" aria-describedby="la-proof-err"><span class="err" id="la-proof-err" hidden>Isi dengan tautan yang diawali https://</span></div>
-            <button class="send" type="submit"><span class="send-t">Kirim laporan</span><span aria-hidden="true">&gt;</span></button>
-            <p class="small">Laporan dikirim tanpa nama dan email. Jangan menulis data pribadimu di cerita.</p>
-            <p class="err" id="la-send-err" role="alert" hidden>Laporan belum terkirim. Periksa koneksi internet lalu coba lagi.</p>
-          </div>
-          <div class="done" hidden aria-live="polite" tabindex="-1">
-            <p class="label acc-t">Laporan terkirim. Kode laporan</p>
-            <p class="pix code" id="la-code">LA-000000</p>
-            <p class="muted">Simpan kode ini. Tim CIM memeriksa laporan tanpa mengetahui identitasmu, lalu kasus yang terverifikasi diteruskan ke prodi atau pembina organisasi.</p>
-            <button class="btn" type="button" id="la-again">Buat laporan lain <span class="gt">&gt;</span></button>
-          </div>
-        </div>
-        <ol class="status" aria-label="Status laporan"><li>01 Diterima</li><li>02 Diverifikasi</li><li>03 Ditindaklanjuti</li></ol>
-      </form>
     </div>
   </section>
 
@@ -803,55 +728,6 @@ ol, ul { list-style: none; }
   // Pixel art: setelah tersusun, gelombang pelan berjalan
   var px = document.querySelector(".px");
   if (px && !reduce) setTimeout(function () { px.classList.add("idle"); }, 2100);
-
-  // Lapor Aman: laporan dikirim ke Google Form milik tim CIM tanpa nama dan email
-  var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfAu2cvqPHn_OG4R1716t-3Omur4EScOzJvlDXIS45xhe8Gqg/formResponse";
-  var ENTRY = { kode: "entry.716570743", tanggal: "entry.2111619883", jam: "entry.513980460", tempat: "entry.1610955051", cerita: "entry.1232582380", bukti: "entry.511615859" };
-  var form = document.getElementById("lapor");
-  var fields = form.querySelector(".lapor-fields"), done = form.querySelector(".done");
-  var when = form.elements.when, time = form.elements.time, where = form.elements.where, what = form.elements.what, proof = form.elements.proof;
-  var sendBtn = form.querySelector(".send"), sendTxt = form.querySelector(".send-t"), sendErr = document.getElementById("la-send-err");
-  var steps = form.querySelectorAll(".status li");
-  var pad = function (n) { return String(n).padStart(2, "0"); };
-  var now = new Date(), today = now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(now.getDate());
-  when.max = today; when.defaultValue = today;
-  var check = function (el) {
-    var v = el.value.trim();
-    var bad = el === proof ? (v !== "" && !/^https?:\/\/\S+$/i.test(v)) : (!v || (el === what && v.length < 15) || (el === when && v > when.max));
-    el.setAttribute("aria-invalid", bad ? "true" : "false");
-    document.getElementById(el.id + "-err").hidden = !bad;
-    return bad;
-  };
-  [when, where, what, proof].forEach(function (el) {
-    el.addEventListener(el.tagName === "SELECT" ? "change" : "input", function () { if (el.getAttribute("aria-invalid") === "true") check(el); });
-  });
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var bad = [when, where, what, proof].filter(check);
-    if (bad.length) { bad[0].focus(); return; }
-    var code = "LA-" + Math.random().toString(36).slice(2, 8).toUpperCase().padEnd(6, "0");
-    var body = new URLSearchParams();
-    body.append(ENTRY.kode, code);
-    body.append(ENTRY.tanggal, when.value);
-    body.append(ENTRY.jam, time.value);
-    body.append(ENTRY.tempat, where.value);
-    body.append(ENTRY.cerita, what.value.trim());
-    body.append(ENTRY.bukti, proof.value.trim());
-    sendBtn.disabled = true; sendTxt.textContent = "Mengirim..."; sendErr.hidden = true;
-    fetch(FORM_URL, { method: "POST", mode: "no-cors", body: body }).then(function () {
-      document.getElementById("la-code").textContent = code;
-      fields.hidden = true; done.hidden = false; done.focus({ preventScroll: true });
-      steps[0].classList.add("on");
-    }).catch(function () {
-      sendErr.hidden = false;
-    }).then(function () { sendBtn.disabled = false; sendTxt.textContent = "Kirim laporan"; });
-  });
-  document.getElementById("la-again").addEventListener("click", function () {
-    form.reset();
-    steps.forEach(function (s) { s.classList.remove("on"); });
-    [when, where, what, proof].forEach(function (el) { el.removeAttribute("aria-invalid"); document.getElementById(el.id + "-err").hidden = true; });
-    done.hidden = true; fields.hidden = false; when.focus();
-  });
 
   // Muncul bertahap saat discroll
   var rvEls = document.querySelectorAll(".rv");
