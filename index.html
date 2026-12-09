@@ -247,6 +247,11 @@ ol, ul { list-style: none; }
 
 .grid-2.tind { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
 
+.fakchips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 4px; }
+.fakchips a { display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: 11px 12px; border: 1px solid var(--line2); font: 500 13px/1 var(--mono); transition: background .2s; }
+.fakchips a:hover { background: var(--hover); }
+.fakchips a:hover .gt { transform: translateX(3px); }
+
 /* nilai */
 .chain { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 16px; align-items: stretch; margin: 56px 0 24px; }
 .node { display: grid; gap: 10px; align-content: start; padding: 22px; border: 1px solid var(--line); }
@@ -582,7 +587,7 @@ ol, ul { list-style: none; }
         <div class="shead rv">
           <p class="idx label"><span class="acc-t">[05]</span>Tindakan<i class="rule"></i></p>
           <h2 class="h2" id="h-tindakan">Mulai dari yang paling dekat</h2>
-          <p class="lead">Dua hal yang bisa langsung kamu lakukan, dari teman terdekat sampai organisasi.</p>
+          <p class="lead">Tiga hal yang bisa langsung kamu lakukan, dari teman terdekat sampai organisasi.</p>
         </div>
         <div class="table rv">
           <details class="ac" open>
@@ -594,8 +599,25 @@ ol, ul { list-style: none; }
               <li><span class="num muted">04</span><span>Tawarkan bantuan, misalnya belajar bersama.</span></li>
             </ol>
           </details>
+          <details class="ac" open>
+            <summary><span class="num">05.2</span><span class="h3">Lapor ke fakultas</span><span class="pm" aria-hidden="true"></span></summary>
+            <div class="acb">
+              <p class="muted">Kalau melihat kecurangan, buat laporan lewat website fakultasmu atau langsung ke dosen pengampu dan program studi. Untuk kasus dana organisasi, sampaikan ke pembina organisasi.</p>
+              <ul class="fakchips">
+                <li><a href="https://see.telkomuniversity.ac.id/" target="_blank" rel="noopener" aria-label="Website Fakultas Teknik Elektro">FTE<span class="gt" aria-hidden="true">&gt;</span></a></li>
+                <li><a href="https://sie.telkomuniversity.ac.id/" target="_blank" rel="noopener" aria-label="Website Fakultas Rekayasa Industri">FRI<span class="gt" aria-hidden="true">&gt;</span></a></li>
+                <li><a href="https://soc.telkomuniversity.ac.id/" target="_blank" rel="noopener" aria-label="Website Fakultas Informatika">FIF<span class="gt" aria-hidden="true">&gt;</span></a></li>
+                <li><a href="https://seb.telkomuniversity.ac.id/" target="_blank" rel="noopener" aria-label="Website Fakultas Ekonomi dan Bisnis">FEB<span class="gt" aria-hidden="true">&gt;</span></a></li>
+                <li><a href="https://scs.telkomuniversity.ac.id/" target="_blank" rel="noopener" aria-label="Website Fakultas Komunikasi dan Ilmu Sosial">FKS<span class="gt" aria-hidden="true">&gt;</span></a></li>
+                <li><a href="https://sci.telkomuniversity.ac.id/" target="_blank" rel="noopener" aria-label="Website Fakultas Industri Kreatif">FIK<span class="gt" aria-hidden="true">&gt;</span></a></li>
+                <li><a href="https://sas.telkomuniversity.ac.id/" target="_blank" rel="noopener" aria-label="Website Fakultas Ilmu Terapan">FIT<span class="gt" aria-hidden="true">&gt;</span></a></li>
+                <li><a href="https://telkomuniversity.ac.id/" target="_blank" rel="noopener" aria-label="Website Fakultas Kedokteran, lewat website Telkom University">FK<span class="gt" aria-hidden="true">&gt;</span></a></li>
+              </ul>
+              <p class="small">FK belum punya website sendiri, jadi diarahkan ke website Telkom University.</p>
+            </div>
+          </details>
           <details class="ac">
-            <summary><span class="num">05.2</span><span class="h3">Kas Terbuka</span><span class="pm" aria-hidden="true"></span></summary>
+            <summary><span class="num">05.3</span><span class="h3">Kas Terbuka</span><span class="pm" aria-hidden="true"></span></summary>
             <div class="acb"><p class="muted">Pengurus menerbitkan laporan kas organisasi setiap bulan, dan anggota terbiasa bertanya ke mana uang kas digunakan.</p></div>
           </details>
         </div>
