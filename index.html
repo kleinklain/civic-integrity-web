@@ -867,7 +867,7 @@ ol, ul { list-style: none; }
     $("k-lapor-t").textContent = (d.lapor || 0) + " dari " + n + " orang";
     setCount($("k-aman"), d.aman_n ? d.aman_jml / d.aman_n : 0, 2);
     $("k-aman-t").textContent = "identitas dijaga";
-    var src = $("k-src"); src.textContent = "Angka langsung dari survei Peduli atau Diam?, bertambah setiap ada yang mengisi."; src.classList.add("live");
+    var src = $("k-src"); src.textContent = "Angka langsung dari survei kami, bertambah setiap ada yang mengisi."; src.classList.add("live");
     // Hambatan: alasan dari survei baru, diurutkan dari yang terbanyak
     var rows = REASONS.map(function (r) { return { label: r[1], cat: r[2], p: pct(d[r[0]] || 0, n) }; })
       .sort(function (a, b) { return b.p - a.p; });
@@ -875,7 +875,7 @@ ol, ul { list-style: none; }
     list.innerHTML = rows.map(function (r) {
       return '<li class="reason"><div class="rh"><span>' + r.label + '</span><span class="mono" data-count="' + r.p.toFixed(1) + '" data-suffix="%">' + fmt(r.p, 1, "%") + "</span></div>" + segHtml(r.p, r.cat) + "</li>";
     }).join("");
-    $("h-src").textContent = "Alasan responden tidak melapor, dihitung langsung dari survei Peduli atau Diam? (" + n + " responden). Boleh memilih lebih dari satu.";
+    $("h-src").textContent = "Alasan responden tidak melapor, dihitung langsung dari survei kami (" + n + " responden). Boleh memilih lebih dari satu.";
     var note = $("h-note"); note.hidden = false;
     note.textContent = fmt(pct(d.r_tidakragu || 0, n), 1, "%") + " responden menjawab tidak ragu melapor.";
     $("h-oth").hidden = true;
