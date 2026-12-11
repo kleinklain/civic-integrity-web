@@ -867,7 +867,7 @@ ol, ul { list-style: none; }
     $("k-lapor-t").textContent = (d.lapor || 0) + " dari " + n + " orang";
     setCount($("k-aman"), d.aman_n ? d.aman_jml / d.aman_n : 0, 2);
     $("k-aman-t").textContent = "identitas dijaga";
-    var src = $("k-src"); src.textContent = "Angka langsung dari survei kami, bertambah setiap ada yang mengisi."; src.classList.add("live");
+    var src = $("k-src"); src.textContent = "Angka langsung dari survei kami."; src.classList.add("live");
     // Hambatan: alasan dari survei baru, diurutkan dari yang terbanyak
     var rows = REASONS.map(function (r) { return { label: r[1], cat: r[2], p: pct(d[r[0]] || 0, n) }; })
       .sort(function (a, b) { return b.p - a.p; });
